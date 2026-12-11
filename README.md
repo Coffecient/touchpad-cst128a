@@ -26,6 +26,12 @@ idf.py -p PORT flash monitor
 
 串口速率为 `115200`。触摸时输出 `contacts=...` 和原始坐标；实体按键输出 `button=down` / `button=up`。两个并联的实体开关共用一个按键信号，无需另接 GPIO。
 
+### 在 VS Code 中使用
+
+安装推荐的 ESP-IDF 扩展。首次打开项目时，如果还没有本地 `.vscode/settings.json`，可以把 [项目设置模板](.vscode/settings.example.json) 复制为该文件；已有设置时按需合并，不必覆盖。用命令面板里的 **ESP-IDF: Select Current ESP-IDF Version** 和 **ESP-IDF: Select Port to Use** 选择本机安装和串口。
+
+仓库只提交扩展推荐、[GDB 调试入口](.vscode/launch.json)和无本机路径的设置模板；扩展写入的实际设置和自动生成的 IntelliSense 配置不进入版本库。
+
 ## 许可
 
 [MIT](LICENSE)。

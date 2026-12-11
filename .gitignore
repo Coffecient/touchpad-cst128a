@@ -74,9 +74,14 @@ Desktop.ini
 # User-specific configuration files
 *.user
 *.workspace
+*.code-workspace
 *.suo
 *.sln.docstates
-/.vscode/
+!/.vscode/
+/.vscode/*
+!/.vscode/extensions.json
+!/.vscode/launch.json
+!/.vscode/settings.example.json
 /.devcontainer/
 
 # Local original; the published wiring image is a metadata-free copy.
